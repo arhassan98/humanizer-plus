@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer Plus"
+  short_description: "Refine prose while preserving voice and meaning"
+  default_prompt: "Use $humanizer-plus to make this text sound natural while preserving its facts, voice, and intended audience."
